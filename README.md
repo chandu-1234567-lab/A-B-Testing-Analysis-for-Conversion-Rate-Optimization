@@ -1,0 +1,2 @@
+# A-B-Testing-Analysis-for-Conversion-Rate-Optimization
+The test produced a Z-statistic of approximately -10.35 and a p-value around 3.99e-25. Since the p-value is  lower than the significance level of 0.05, I rejected the null hypothesis. This indicates strong statistical evidence that the conversion rates differ between the two groups. The negative Z-score suggests that Group B outperformed Group A.
